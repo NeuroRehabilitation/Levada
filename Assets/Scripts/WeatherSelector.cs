@@ -32,7 +32,7 @@ public class WeatherSelector : MonoBehaviour
         WeatherType.Fog
     };
 
-    private int currentIndex;
+    public int currentIndex;
 
     private void Awake()
     {

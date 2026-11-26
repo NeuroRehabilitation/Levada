@@ -27,7 +27,7 @@ public class WindSelector : MonoBehaviour
         WindLevel.VeryStrong
     };
 
-    private int currentIndex;
+    public int currentIndex;
 
     private void Awake()
     {
